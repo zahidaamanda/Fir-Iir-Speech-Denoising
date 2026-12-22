@@ -162,16 +162,6 @@ Notebook juga membuat arsip `hasil_proyek_fir_iir.zip` di folder kerja.
 
 ---
 
-## Keterbatasan
-
-- Hanya *white noise* yang diuji; *noise* lain (misalnya hum 50 Hz atau *noise* lingkungan) dapat memberi hasil berbeda, terutama pada fase dan *latency* IIR dengan transisi sempit.
-- Hanya satu respons *low-pass* 4 kHz dan satu konfigurasi orde per keluarga filter, sehingga hasil tidak dapat digeneralisasi ke semua desain FIR dan IIR.
-- Rekaman dianggap bersih; hanya 10 rekaman dengan satu realisasi *noise* per level yang digunakan.
-- Penilaian berbasis SNR tidak sepenuhnya mewakili kejelasan ucapan; metrik persepsi (PESQ, STOI) dan uji dengar formal belum dilakukan.
-- Pada mode kausal, *delay* diselaraskan dengan pergeseran bulat; distorsi fase sisa pada IIR tetap tercermin pada hasil.
-
----
-
 ## Referensi
 
 - Liu, S. H., Sabrina, N. H., & Hardson, H. (2023). Comparison of FIR and IIR filters for audio signal noise reduction. *Ultima Computing: Jurnal Sistem Komputer, 15*(1), 19–24. https://doi.org/10.31937/sk.v15i1.3171
